@@ -13,9 +13,9 @@
 
 ## 启用 GitHub Pages
 1. 打开仓库 Settings → Pages。
-2. 在 Build and deployment 中选择 **Deploy from a branch**。
-3. Branch 选择 **main**，目录选择 **/(root)**，点击 Save。
-4. 等待 GitHub Pages 发布完成。
+2. 在 Build and deployment → Source 中选择 **GitHub Actions**。
+3. 保存设置。仓库已包含 Pages 自动部署工作流；向 `main` 分支提交代码后会自动发布，也可在 Actions 中手动运行工作流。
+4. 等待名为 Deploy static site to GitHub Pages 的工作流完成。
 
 网站地址：
 https://jhx007.github.io/xiaomi-new-year-2027/
